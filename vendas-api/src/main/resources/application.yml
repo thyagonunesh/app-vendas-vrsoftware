@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: pedidos-api
+
+  rabbitmq:
+    host: jaragua-01.lmq.cloudamqp.com
+    port: 5672
+    username: bjnuffmq
+    password: gj-YQIiEXyfxQxjsZtiYDKeXIT8ppUq7
+    virtual-host: bjnuffmq
+
+logging:
+  level:
+    root: INFO
+    org.springframework.amqp: DEBUG
